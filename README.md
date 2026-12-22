@@ -3,7 +3,7 @@
 WhatsApp, Google Chat, YouTube, X y Reddit en una sola ventana de Windows, con el menor consumo de memoria posible.
 
 ## Usar
-Baja **[Chatsuite-portable.zip](https://github.com/Paoko03/chatsuite-descargas/releases/latest/download/Chatsuite-portable.zip)**, descomprime la carpeta donde quieras y abre `Chatsuite.exe`. No se instala. `WebView2Loader.dll` tiene que quedar en la misma carpeta. Necesita Windows 10 u 11 de 64 bits con Microsoft Edge WebView2, que normalmente ya viene incluido.
+Baja **[Chatsuite-portable.zip](https://github.com/Paoko03/chatsuite-descargas/raw/main/Chatsuite-portable.zip)**, descomprime la carpeta donde quieras y abre `Chatsuite.exe`. No se instala. `WebView2Loader.dll` tiene que quedar en la misma carpeta. Necesita Windows 10 u 11 de 64 bits con Microsoft Edge WebView2, que normalmente ya viene incluido.
 
 - **Ctrl+1 a Ctrl+5**: WhatsApp, Chat, YouTube, X, Reddit. **Ctrl+L**: barra de dirección.
 - Clic derecho en un ícono: recargar, recibir mensajes en segundo plano (solo chats), cerrar y liberar memoria.
