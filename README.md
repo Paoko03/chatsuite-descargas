@@ -18,4 +18,4 @@ Las sesiones y la configuración quedan en la carpeta `datos`, junto al programa
 ## Cómo ahorra memoria
 - Cada página se carga recién cuando la abres.
 - Los chats ocultos piden al motor bajar su consumo, pero siguen conectados.
-- YouTube, X y Reddit, ocultos y sin sonido, se suspenden al minuto y se cierran a los 10 minutos. Al volver, abren la misma página.
+- YouTube, X y Reddit, ocultos y en silencio, se suspenden al minuto y se cierran a los 10 minutos. El tiempo parte de cero cada vez que suena algo. Al volver, abren la misma página.
