@@ -1,3 +1,3 @@
-version=0.3.5
-Chatsuite.exe=cbcfef81f9df4b05fa99bcc8baf1b336414e529ce7572977a72ba216950ee91e
+version=0.3.6
+Chatsuite.exe=90622a1cc01eabb2ea66373873231e3aae2325990e2402b49f37a9f6cd7fa8fb
 WebView2Loader.dll=86545b66cdb0603bc26b626fb9ad610cb6e71f28d468f5ea66df23b03dda96d5
